@@ -1,0 +1,14 @@
+=== check_lean.sh ===
+Lean (version 4.35.0, release-platform, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'CriticalMatter.radial_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMatter.flux_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMatter.exterior_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMatter.angular_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMatter.local_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMatter.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMatter.denominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalMatter.kernel_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== python3 -I -B verify_pc4426.py ===
+Certified positive coefficient exceeds 2497/800
+All exact arithmetic checks passed.
